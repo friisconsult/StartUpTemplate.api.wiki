@@ -1,1 +1,1 @@
-`a href="https://friisconsult.com"`Friis Consult ApS
+[Friis Consult ApS](https://friisconsult.com)
